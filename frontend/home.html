@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pandeyji Eatery</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <a href="#home">HOME</a> |
+            <a href="#menu">MENU</a> |
+            <a href="#location">LOCATION</a> |
+            <a href="#aboutus">ABOUT US</a> |
+            <a href="#contactus">CONTACT US</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home">
+
+        <img src="images/banner.jpg" class="banner-img">
+
+        <div class="banner-text">
+            Spicing Up Your Life with a Taste of India!
+        </div>
+
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+
+        <h2>Our Menu</h2>
+
+        <div class="grid-container">
+
+            <div class="menu-card">
+                <img src="images/menu1.jpg">
+            </div>
+
+            <div class="menu-card">
+                <img src="images/menu2.jpg">
+            </div>
+
+            <div class="menu-card">
+                <img src="images/menu3.jpg">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LOCATION -->
+    <section id="location">
+
+        <h2>Location</h2>
+
+        <p>38 Patli Gali, Mumbai</p>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contactus">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Got questions? Want to place an order?
+            Call us at +91791234567
+            or email us at info@atliqfastfood.com
+        </p>
+
+    </section>
+
+</div>
+
+<!-- CHATBOT -->
+
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="mira-chatbot-for-food-delivery"
+  agent-id="476be939-17ad-4f71-94aa-92856bfba237"
+  language-code="en"
+></df-messenger>
+
+</body>
+</html>

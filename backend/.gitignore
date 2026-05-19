@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment files
+.env
+
+# ngrok
+ngrok.exe
+ngrok
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
